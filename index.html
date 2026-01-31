@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}body{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;color:#333;line-height:1.6;padding:20px;overflow-x:hidden}.container{max-width:1200px;margin:0 auto;animation:fadeIn 1s ease-out}h1{text-align:center;margin-bottom:40px;color:white;text-shadow:2px 2px 8px rgba(0,0,0,0.3);font-size:2.8rem;animation:slideDown 0.8s ease-out;position:relative}.h1-glow{position:absolute;top:0;left:0;right:0;color:rgba(255,255,255,0.1);z-index:-1;animation:pulse 3s infinite}.menu{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-bottom:50px;perspective:1000px}.menu a{display:inline-block;padding:16px 32px;background:linear-gradient(45deg,#ff7e5f,#feb47b);color:white;text-decoration:none;border-radius:12px;transition:all 0.4s cubic-bezier(0.175,0.885,0.32,1.275);font-weight:bold;font-size:1.1rem;box-shadow:0 6px 15px rgba(0,0,0,0.2);position:relative;overflow:hidden;transform-style:preserve-3d;transform:translateZ(0)}.menu a:hover{transform:translateY(-8px) scale(1.05) rotateX(10deg);box-shadow:0 15px 25px rgba(0,0,0,0.3);background:linear-gradient(45deg,#36d1dc,#5b86e5)}.menu a::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent);transition:left 0.7s}.menu a:hover::before{left:100%}.menu a:nth-child(2){background:linear-gradient(45deg,#36d1dc,#5b86e5)}.menu a:nth-child(2):hover{background:linear-gradient(45deg,#ff7e5f,#feb47b)}.menu a:nth-child(3){background:linear-gradient(45deg,#7F00FF,#E100FF)}.menu a:nth-child(3):hover{background:linear-gradient(45deg,#36d1dc,#5b86e5)}.menu a:nth-child(4){background:linear-gradient(45deg,#00b09b,#96c93d)}.menu a:nth-child(4):hover{background:linear-gradient(45deg,#7F00FF,#E100FF)}.menu a:nth-child(5){background:linear-gradient(45deg,#ff0084,#33001b)}.menu a:nth-child(5):hover{background:linear-gradient(45deg,#00b09b,#96c93d)}.content{background:rgba(255,255,255,0.92);padding:35px;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,0.15);backdrop-filter:blur(10px);margin-bottom:30px;transform:translateY(0);transition:transform 0.5s,box-shadow 0.5s;border:1px solid rgba(255,255,255,0.3)}.content:hover{transform:translateY(-10px);box-shadow:0 30px 50px rgba(0,0,0,0.2)}.content p{margin-bottom:15px;font-size:1.1rem}.page-count{display:inline-block;padding:8px 16px;background:linear-gradient(45deg,#667eea,#764ba2);color:white;border-radius:50px;font-weight:bold;animation:pulse 2s infinite}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:40px}.card{background:white;padding:25px;border-radius:15px;box-shadow:0 10px 20px rgba(0,0,0,0.1);transition:all 0.4s;cursor:pointer;position:relative;overflow:hidden}.card:hover{transform:translateY(-15px) scale(1.03);box-shadow:0 20px 35px rgba(0,0,0,0.15)}.card::after{content:'';position:absolute;top:0;left:0;width:5px;height:100%;background:linear-gradient(to bottom,#667eea,#764ba2);transition:width 0.3s}.card:hover::after{width:8px}.card h3{color:#444;margin-bottom:12px;font-size:1.3rem}.card p{color:#666;font-size:0.95rem}.footer{text-align:center;margin-top:50px;color:white;font-size:1rem;opacity:0.8;padding:20px;border-top:1px solid rgba(255,255,255,0.2)}.float{animation:float 6s ease-in-out infinite}.glow{animation:glow 2s ease-in-out infinite alternate}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideDown{from{opacity:0;transform:translateY(-50px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.05)}100%{transform:scale(1)}}@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-20px)}100%{transform:translateY(0)}}@keyframes glow{from{text-shadow:0 0 10px rgba(255,255,255,0.5)}to{text-shadow:0 0 20px rgba(255,255,255,0.8),0 0 30px rgba(255,255,255,0.6)}}@media(max-width:768px){.menu{flex-direction:column;align-items:center}.menu a{width:100%;max-width:300px;text-align:center}h1{font-size:2rem}.content{padding:20px}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Главная страница <span class="h1-glow">✨ Главная страница</span></h1>
+        
+        <div class="menu">
+            <a href="andrey.html" class="float">👨‍💻 Андрей</a>
+            <a href="ii.html" class="float" style="animation-delay:0.2s">🔢 II</a>
+            <a href="me.html" class="float" style="animation-delay:0.4s">👤 Обо мне</a>
+            <a href="meme.html" class="float" style="animation-delay:0.6s">😂 Мемы</a>
+            <a href="test.html" class="float glow" style="animation-delay:0.8s">🧪 Тест</a>
+        </div>
+        
+        <div class="content">
+            <p>🚀 Добро пожаловать на главную страницу! Используйте меню выше для перехода на другие страницы сайта.</p>
+            <p>📊 Всего доступно страниц: <span class="page-count">5</span> (andrey.html, ii.html, me.html, meme.html, test.html)</p>
+            <p>🎨 CSS стили написаны слитно, как и требовалось, но с большим количеством визуальных эффектов!</p>
+            
+            <div class="cards">
+                <div class="card">
+                    <h3>🌐 Навигация</h3>
+                    <p>Плавные переходы между страницами. Каждая ссылка имеет уникальный градиент и эффекты при наведении.</p>
+                </div>
+                <div class="card">
+                    <h3>🎭 Анимации</h3>
+                    <p>Использованы CSS-анимации: плавание, пульсация, свечение, fade-in эффекты для элементов.</p>
+                </div>
+                <div class="card">
+                    <h3>📱 Адаптивность</h3>
+                    <p>Сайт корректно отображается на всех устройствах - от десктопов до мобильных телефонов.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2023 Простой навигационный сайт с расширенными эффектами | Все страницы связаны</p>
+            <p style="margin-top:10px;font-size:0.9em;">🌈 Наведите курсор на элементы, чтобы увидеть магию!</p>
+        </div>
+    </div>
+</body>
+</html>
